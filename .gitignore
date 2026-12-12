@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local datasets and verification outputs
+news_dataset.csv
+Transformed Data Set - Sheet1.csv
+wine-clustering.csv
